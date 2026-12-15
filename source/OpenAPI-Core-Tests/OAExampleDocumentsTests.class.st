@@ -18,22 +18,22 @@ OAExampleDocumentsTests >> testAllBundledExamplesRoundTripExceptUspto [
 
 { #category : 'tests' }
 OAExampleDocumentsTests >> testApiWithExamplesIsValid [
-	self assert: (OADocumentValidator isValidDocument: OAExampleDocuments apiWithExamples)
+	self assert: (OADocumentValidator validationErrorMessageFor: OAExampleDocuments apiWithExamples) equals: nil
 ]
 
 { #category : 'tests' }
 OAExampleDocumentsTests >> testCallbackExampleIsValid [
-	self assert: (OADocumentValidator isValidDocument: OAExampleDocuments callbackExample)
+	self assert: (OADocumentValidator validationErrorMessageFor: OAExampleDocuments callbackExample) equals: nil
 ]
 
 { #category : 'tests' }
 OAExampleDocumentsTests >> testLinkExampleIsValid [
-	self assert: (OADocumentValidator isValidDocument: OAExampleDocuments linkExample)
+	self assert: (OADocumentValidator validationErrorMessageFor: OAExampleDocuments linkExample) equals: nil
 ]
 
 { #category : 'tests' }
 OAExampleDocumentsTests >> testPetstoreExpandedIsValid [
-	self assert: (OADocumentValidator isValidDocument: OAExampleDocuments petstoreExpanded)
+	self assert: (OADocumentValidator validationErrorMessageFor: OAExampleDocuments petstoreExpanded) equals: nil
 ]
 
 { #category : 'tests' }
@@ -56,12 +56,12 @@ OAExampleDocumentsTests >> testPetstoreExpandedPetSchemaMergesAllOfBranchesForRe
 
 { #category : 'tests' }
 OAExampleDocumentsTests >> testPetstoreIsValid [
-	self assert: (OADocumentValidator isValidDocument: OAExampleDocuments petstore)
+	self assert: (OADocumentValidator validationErrorMessageFor: OAExampleDocuments petstore) equals: nil
 ]
 
 { #category : 'tests' }
 OAExampleDocumentsTests >> testUsptoIsValid [
-	self assert: (OADocumentValidator isValidDocument: OAExampleDocuments uspto)
+	self assert: (OADocumentValidator validationErrorMessageFor: OAExampleDocuments uspto) equals: nil
 ]
 
 { #category : 'tests' }
